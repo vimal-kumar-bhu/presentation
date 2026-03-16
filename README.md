@@ -1,2 +1,5 @@
 # presentation
-Scientific computing using NumPy and Matplotlib etc
+Scientific computing using python 
+
+python library
+
